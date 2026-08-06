@@ -1,0 +1,57 @@
+<svg viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1B263B"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#2E3B52" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A2F38"/>
+      <stop offset="100%" stop-color="#14171C"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="700" fill="url(#skyGrad)"/>
+  <rect width="900" height="700" fill="url(#spot)"/>
+
+  <!-- floor -->
+  <rect x="0" y="470" width="900" height="230" fill="url(#floorGrad)"/>
+  <rect x="0" y="470" width="900" height="6" fill="#F2A900" opacity="0.85"/>
+
+  <!-- floor reflection lines -->
+  <g opacity="0.15" stroke="#8D99AE" stroke-width="2">
+    <line x1="0" y1="520" x2="900" y2="520"/>
+    <line x1="0" y1="570" x2="900" y2="570"/>
+    <line x1="0" y1="620" x2="900" y2="620"/>
+  </g>
+
+  <!-- car shadow -->
+  <ellipse cx="450" cy="600" rx="330" ry="30" fill="#000000" opacity="0.35"/>
+
+  <!-- sedan, scaled/positioned -->
+  <g transform="translate(100,260) scale(1.15)">
+    <path d="M55,278 C55,248 82,232 118,228 L160,198 C182,176 218,166 258,166 L380,166 C412,166 436,180 452,202 L478,232 C512,236 545,252 545,278 L545,290 C545,298 538,303 528,303 L505,303 C505,281 486,265 465,265 C444,265 425,281 425,303 L175,303 C175,281 156,265 135,265 C114,265 95,281 95,303 L75,303 C63,303 55,298 55,290 Z" fill="#D62828"/>
+    <path d="M170,200 C188,182 220,172 260,172 L376,172 C400,172 418,182 430,198 L436,226 L164,226 Z" fill="#D62828"/>
+    <path d="M186,204 C198,190 220,180 261,180 L322,180 L322,222 L178,222 Z" fill="#AEE3F5" opacity="0.9"/>
+    <path d="M330,180 L374,180 C392,180 404,188 414,200 L424,222 L330,222 Z" fill="#AEE3F5" opacity="0.9"/>
+    <rect x="55" y="234" width="490" height="8" fill="#F2A900" opacity="0.9"/>
+    <circle cx="70" cy="290" r="10" fill="#FFE8A3"/>
+    <circle cx="530" cy="290" r="8" fill="#F2A900"/>
+    
+    <circle cx="150" cy="303" r="40" fill="#0F1114"/>
+    <circle cx="150" cy="303" r="31" fill="#3A3F47"/>
+    <circle cx="150" cy="303" r="13" fill="#8D99AE"/>
+    
+    
+    <circle cx="465" cy="303" r="40" fill="#0F1114"/>
+    <circle cx="465" cy="303" r="31" fill="#3A3F47"/>
+    <circle cx="465" cy="303" r="13" fill="#8D99AE"/>
+    
+  </g>
+
+  <!-- amber ground glow under car -->
+  <ellipse cx="450" cy="602" rx="180" ry="10" fill="#F2A900" opacity="0.25"/>
+</svg>

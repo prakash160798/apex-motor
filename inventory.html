@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory | Apex Motors</title>
+  <meta name="description" content="Browse the full Apex Motors inventory of sedans, SUVs, trucks, sports cars, and electric vehicles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <nav class="navbar container">
+      <a href="index.html" class="logo">Apex<span>Motors</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="inventory.html" class="active">Inventory</a></li>
+        <li><a href="categories.html">Categories</a></li>
+        <li><a href="featured-deals.html">Featured Deals</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>Our Inventory</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> / Inventory</p>
+    </div>
+  </section>
+
+  <section class="products">
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Vehicles</button>
+        <button class="filter-btn" data-filter="sedans">Sedans</button>
+        <button class="filter-btn" data-filter="suv">SUVs</button>
+        <button class="filter-btn" data-filter="trucks">Trucks</button>
+        <button class="filter-btn" data-filter="sports">Sports Cars</button>
+        <button class="filter-btn" data-filter="electric">Electric &amp; Hybrid</button>
+        <button class="filter-btn" data-filter="certified">Certified</button>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card" data-category="sedans">
+          <span class="tag">New</span>
+          <div class="product-image"><img src="images/car-sedan.svg" alt="2024 Aurora GT sedan in red" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★★</div>
+            <h3>2024 Aurora GT Sedan</h3>
+            <div class="price">$28,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="sedans">
+          
+          <div class="product-image"><img src="images/car-sedan.svg" alt="2023 Meridian LX sedan" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★☆</div>
+            <h3>2023 Meridian LX Sedan</h3>
+            <div class="price">$23,499</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="suv">
+          <span class="tag">Best Seller</span>
+          <div class="product-image"><img src="images/car-suv.svg" alt="2024 Trailhawk 4x4 SUV in steel blue" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★★</div>
+            <h3>2024 Trailhawk 4x4 SUV</h3>
+            <div class="price">$34,999 <span class="old">$38,499</span></div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="suv">
+          
+          <div class="product-image"><img src="images/car-suv.svg" alt="2023 Highland crossover SUV" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★☆</div>
+            <h3>2023 Highland Crossover</h3>
+            <div class="price">$29,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="trucks">
+          <span class="tag">New</span>
+          <div class="product-image"><img src="images/car-truck.svg" alt="2024 Ironhaul pickup truck" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★★</div>
+            <h3>2024 Ironhaul Pickup Truck</h3>
+            <div class="price">$37,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="trucks">
+          
+          <div class="product-image"><img src="images/car-truck.svg" alt="2022 Roadmaster work truck" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★☆</div>
+            <h3>2022 Roadmaster Work Truck</h3>
+            <div class="price">$26,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="sports">
+          <span class="tag">Popular</span>
+          <div class="product-image"><img src="images/car-sports.svg" alt="2022 Summit Sport coupe" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★★</div>
+            <h3>2022 Summit Sport Coupe</h3>
+            <div class="price">$22,499</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="sports">
+          
+          <div class="product-image"><img src="images/car-sports.svg" alt="2024 Velocity RS sports coupe" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★☆</div>
+            <h3>2024 Velocity RS Coupe</h3>
+            <div class="price">$41,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="electric">
+          <span class="tag">New</span>
+          <div class="product-image"><img src="images/car-electric.svg" alt="2024 Volt Electra EV sedan" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★★</div>
+            <h3>2024 Volt Electra EV</h3>
+            <div class="price">$36,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="electric">
+          
+          <div class="product-image"><img src="images/car-electric.svg" alt="2023 EcoDrive hybrid sedan" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★☆</div>
+            <h3>2023 EcoDrive Hybrid Sedan</h3>
+            <div class="price">$27,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="certified">
+          <span class="tag">Certified</span>
+          <div class="product-image"><img src="images/car-sedan.svg" alt="2021 certified pre-owned Aurora sedan" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★★</div>
+            <h3>2021 Aurora Sedan (Certified)</h3>
+            <div class="price">$17,999</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+        <div class="product-card" data-category="certified">
+          <span class="tag">Certified</span>
+          <div class="product-image"><img src="images/car-suv.svg" alt="2020 certified pre-owned Highland SUV" /></div>
+          <div class="product-info">
+            <div class="stars">★★★★☆</div>
+            <h3>2020 Highland SUV (Certified)</h3>
+            <div class="price">$19,499</div>
+            <a href="#" class="btn btn-primary">View Details</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo">Apex Motors</div>
+        <p>Straightforward car buying — new, used, and certified pre-owned vehicles with pricing you can trust.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">in</a>
+          <a href="#" aria-label="Twitter">tw</a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="inventory.html">Full Inventory</a></li>
+          <li><a href="categories.html">Categories</a></li>
+          <li><a href="featured-deals.html">Featured Deals</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>123 Motorway Drive, Kurnool, AP, India</li>
+          <li>sales@apexmotors.example</li>
+          <li>+91 98765 43210</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      &copy; 2026 Apex Motors. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
